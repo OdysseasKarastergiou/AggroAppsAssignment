@@ -17,6 +17,9 @@ export default defineNuxtConfig({
   },
 
   app: {
+    // Project Pages live at https://<user>.github.io/<repo>/, so assets need this prefix.
+    // Locally (npm run dev) leave it as '/' by not setting NUXT_APP_BASE_URL.
+    baseURL: process.env.NUXT_APP_BASE_URL || '/',
     head: {
       title: 'Weather Explorer',
       htmlAttrs: { lang: 'en' },
@@ -32,3 +35,4 @@ export default defineNuxtConfig({
     },
   },
 })
+

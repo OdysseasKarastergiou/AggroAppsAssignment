@@ -2,6 +2,8 @@
 
 Junior Frontend Developer assignment for **AgroApps**: a web app for exploring the weather anywhere in the world.
 
+**Live demo:** https://odysseaskarastergiou.github.io/AggroAppsAssignment/
+
 Users can:
 
 - Click anywhere on the world map (Leaflet) to see the weather and some more details at that point.
